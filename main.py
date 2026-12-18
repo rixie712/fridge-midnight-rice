@@ -1,4 +1,4 @@
-"""Fridge at Midnight entry, first draft after team review.
+"""Fridge at Midnight entry, revised after team review.
 
 Nemotron flagged this as the best odds of the day (fresh bounty, five
 paid places), so the line keeps one exact scene: demanding money from
